@@ -2,75 +2,107 @@
 @use 'mixins' as *;
 
 footer {
-    background-color: $color-footer-bg;
-    color: $color-white;
-    padding: 50px 0 25px;
-    margin-top: auto;
     width: 100%;
+    background-color: $color-white;
+    padding: 0 15% 40px;
+    margin-top: auto;
 
-    h2 {
-        font-size: 28px;
-        font-weight: 800;
+    @include tablet {
+        padding: 0 30px 30px;
+    }
+
+    @include mobile {
+        padding: 0 16px 20px;
     }
 }
 
 .footer-container {
-    width: 70%;
+    width: 100%;
     max-width: $bp-desktop;
-    margin: auto;
+    margin: 0 auto;
+    background-color: #111827;
+    border-radius: 24px;
+    padding: 45px 60px 32px;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 40px;
+    gap: 36px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
 
     @include tablet {
-        width: 100%;
-        padding: 0 30px;
+        border-radius: 20px;
+        padding: 35px 35px 25px;
+        gap: 28px;
     }
 
     @include mobile {
-        padding: 0 16px;
-        align-items: flex-start;
-        width: 100%;
-        gap: 20px;
+        border-radius: 16px;
+        padding: 26px 18px 20px;
+        gap: 22px;
+    }
+
+    h2 {
+        font-size: 28px;
+        font-weight: 800;
+        color: $color-white;
+        letter-spacing: 0.5px;
+        text-align: center;
+
+        @include tablet {
+            font-size: 24px;
+        }
+
+        @include mobile {
+            font-size: 20px;
+        }
     }
 }
 
 .footer-contacts {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
     width: 100%;
-    gap: 25px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
 
     @include tablet {
-        display: grid;
         grid-template-columns: 1fr 1fr;
-        gap: 25px;
+        gap: 24px 30px;
     }
 
     @include mobile {
-        display: flex;
-        flex-direction: column;
-        gap: 20px;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px 14px;
     }
 }
 
 .footer-contact {
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 6px;
 
     span {
         font-size: 13px;
+        font-weight: 500;
+        color: #98A2B3;
         display: flex;
         align-items: center;
-        gap: 5px;
-        color: $color-gray-muted;
+        gap: 6px;
 
         img {
             width: 18px;
             height: 18px;
+            display: block;
+            flex-shrink: 0;
+        }
+
+        @include mobile {
+            font-size: 12px;
+            gap: 4px;
+
+            img {
+                width: 16px;
+                height: 16px;
+            }
         }
     }
 
@@ -81,18 +113,41 @@ footer {
         font-size: 15px;
         font-weight: 600;
         font-style: normal;
+        line-height: 1.35;
+        word-break: break-word;
+        transition: color 0.2s;
+
+        &:hover {
+            color: #60A5FA;
+        }
+
+        @include mobile {
+            font-size: 13px;
+        }
     }
 }
 
 .footer-note {
-    font-size: 12px;
-    color: $color-gray-light;
+    font-size: 13px;
+    color: #98A2B3;
     display: flex;
     align-items: center;
-    gap: 5px;
+    justify-content: center;
+    gap: 8px;
+    text-align: center;
 
     img {
-        width: 25px;
-        height: 25px;
+        width: 20px;
+        height: auto;
+        display: block;
+    }
+
+    @include mobile {
+        font-size: 11px;
+        gap: 6px;
+
+        img {
+            width: 18px;
+        }
     }
 }

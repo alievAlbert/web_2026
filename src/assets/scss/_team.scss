@@ -1,0 +1,140 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.team-section {
+    width: 100%;
+    background-color: $color-bg;
+    padding: 90px 15%;
+
+    @include tablet {
+        padding: 60px 30px;
+    }
+
+    @include mobile {
+        padding: 40px 16px;
+    }
+}
+
+.team-container {
+    width: 100%;
+    max-width: $bp-desktop;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+        "title media"
+        "subtitle media"
+        "stats media"
+        "desc media";
+    gap: 20px 60px;
+    align-items: center;
+
+    @include tablet {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "title"
+            "subtitle"
+            "media"
+            "stats"
+            "desc";
+        gap: 20px;
+    }
+
+    @include mobile {
+        gap: 16px;
+    }
+
+    h2 {
+        grid-area: title;
+        font-size: 38px;
+        font-weight: 800;
+        color: $color-dark-alt;
+        line-height: 1.25;
+
+        @include tablet {
+            font-size: 28px;
+        }
+
+        @include mobile {
+            font-size: 22px;
+        }
+    }
+
+    .team-subtitle {
+        grid-area: subtitle;
+        font-size: 15px;
+        line-height: 1.6;
+        color: $color-gray;
+
+        @include mobile {
+            font-size: 13px;
+        }
+    }
+
+    .team-media {
+        grid-area: media;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 12px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+        }
+    }
+
+    .team-stats {
+        grid-area: stats;
+        display: flex;
+        gap: 40px;
+        list-style: none;
+        padding: 10px 0;
+
+        @include mobile {
+            gap: 24px;
+        }
+
+        li {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+
+            strong {
+                font-size: 38px;
+                font-weight: 800;
+                color: $color-dark-alt;
+
+                @include tablet {
+                    font-size: 30px;
+                }
+
+                @include mobile {
+                    font-size: 24px;
+                }
+            }
+
+            span {
+                font-size: 13px;
+                color: $color-gray-light;
+
+                @include mobile {
+                    font-size: 12px;
+                }
+            }
+        }
+    }
+
+    .team-desc {
+        grid-area: desc;
+        font-size: 15px;
+        line-height: 1.6;
+        color: $color-gray;
+
+        @include mobile {
+            font-size: 13px;
+        }
+    }
+}
