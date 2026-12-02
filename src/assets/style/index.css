@@ -347,7 +347,9 @@ body {
   width: 100%;
   height: auto;
   display: block;
-  user-select: none;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
 }
 .hero-bg-animation .hero-column--up .hero-column__track {
   animation: scrollUp 25s linear infinite;
@@ -526,6 +528,9 @@ body {
 .get-contacts-form .input-group input:focus {
   border-bottom-color: #2563EB;
 }
+.get-contacts-form .input-group input::-moz-placeholder {
+  color: rgba(29, 29, 31, 0.2);
+}
 .get-contacts-form .input-group input::placeholder {
   color: rgba(29, 29, 31, 0.2);
 }
@@ -662,8 +667,6 @@ body {
 @media (max-width: 426px) {
   .list-technologies a {
     font-size: 16px;
-    width: 100%;
-    justify-content: space-between;
   }
 }
 @media (max-width: 769px) {
@@ -770,7 +773,8 @@ body {
 .industry-item .industry-icon img {
   width: 24px;
   height: 24px;
-  object-fit: contain;
+  -o-object-fit: contain;
+     object-fit: contain;
   display: block;
 }
 @media (max-width: 426px) {
@@ -1288,6 +1292,9 @@ body {
 .discuss-card .input-group input:focus {
   border-bottom-color: #2563EB;
 }
+.discuss-card .input-group input::-moz-placeholder {
+  color: rgba(29, 29, 31, 0.3);
+}
 .discuss-card .input-group input::placeholder {
   color: rgba(29, 29, 31, 0.3);
 }
@@ -1414,7 +1421,9 @@ body {
   color: #F0F3FA;
   line-height: 1;
   pointer-events: none;
-  user-select: none;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
   z-index: 1;
 }
 @media (max-width: 769px) {
@@ -1438,7 +1447,8 @@ body {
 .stage-card .stage-header img {
   width: 40px;
   height: 40px;
-  object-fit: contain;
+  -o-object-fit: contain;
+     object-fit: contain;
   display: block;
   flex-shrink: 0;
 }
@@ -1708,6 +1718,9 @@ body {
 .book-container .book-form .input-group input:focus {
   border-bottom-color: #2563EB;
 }
+.book-container .book-form .input-group input::-moz-placeholder {
+  color: rgba(29, 29, 31, 0.3);
+}
 .book-container .book-form .input-group input::placeholder {
   color: rgba(29, 29, 31, 0.3);
 }
@@ -1741,7 +1754,8 @@ body {
 .book-container .book-media img {
   max-width: 100%;
   max-height: 480px;
-  object-fit: contain;
+  -o-object-fit: contain;
+     object-fit: contain;
   display: block;
   filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.2));
 }
@@ -1841,7 +1855,9 @@ body {
   align-items: center;
   padding: 24px 0;
   cursor: pointer;
-  user-select: none;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
   gap: 16px;
 }
 .faq-item summary::-webkit-details-marker {
@@ -2078,6 +2094,4 @@ footer {
   .footer-note img {
     width: 18px;
   }
-}
-
-/*# sourceMappingURL=index.css.map */
+}/*# sourceMappingURL=index.css.map */
