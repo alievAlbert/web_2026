@@ -17,6 +17,7 @@
   width: 1em;
   height: 1em;
   cursor: pointer;
+  transform: rotate(180deg);
 }
 
 .list-item__folder {
@@ -28,7 +29,5 @@
 }
 
 .list-item_open > .list-item__inner .list-item__arrow {
-  transform: rotate(180deg);
-}
-
-/*# sourceMappingURL=style.css.map */
+  transform: rotate(360deg);
+}/*# sourceMappingURL=style.css.map */
