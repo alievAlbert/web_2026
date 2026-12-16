@@ -104,7 +104,7 @@ function init() {
             this.el.addEventListener('click', (event) => {
                 const openBtn = event.target.closest('[data-open]');
                 if (!openBtn) return;
-                    const parent = openBtn.closest('[data-parent]');
+                const parent = openBtn.closest('[data-parent]');
             this.toggleItems(parent);
             });
         }
